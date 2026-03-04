@@ -1,0 +1,4 @@
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/ceclabs/Documents/GitHub/ece-232-spring-2026/lab6/lab6_files/Lab_6_1.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'lab_6_1'
+INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/ceclabs/Documents/GitHub/ece-232-spring-2026/lab6/lab6_files/Lab_6_tb.vhd" into library xil_defaultlib
+INFO: [VRFC 10-3107] analyzing entity 'lab_6_tb'

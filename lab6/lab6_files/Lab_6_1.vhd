@@ -28,7 +28,6 @@ architecture behavioral of lab_6_1 is
 begin
 
 
--- Insert your code here.
-
+F <= (A and B) or (A and C) or (B and C);
 
 end behavioral;

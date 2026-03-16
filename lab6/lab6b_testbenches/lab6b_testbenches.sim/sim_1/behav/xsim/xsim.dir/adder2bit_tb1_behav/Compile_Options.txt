@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "adder2bit_tb1_behav" "xil_defaultlib.adder2bit_tb1" -log "elaborate.log" 

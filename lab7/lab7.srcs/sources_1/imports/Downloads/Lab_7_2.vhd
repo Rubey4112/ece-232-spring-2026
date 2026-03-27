@@ -53,6 +53,15 @@ with BBBB select
                 "1000010"	when	"1101",
                 "0110000"	when	"1110",
                 "0111000"	when	"1111";
+                
+ a <= segments(1);
+ b <= segments(2);
+ c <= segments(3);
+ d <= segments(4);
+ e <= segments(5);
+ f <= segments(6);
+ g <= segments(7);
+ 
 
 disp_right <= '0';		-- turn the seven-segment display on
 disp_left <= '1';		-- turn the seven-segment display off

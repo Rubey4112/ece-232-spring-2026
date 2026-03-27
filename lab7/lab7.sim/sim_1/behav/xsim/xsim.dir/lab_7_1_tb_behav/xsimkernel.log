@@ -2,3 +2,6 @@ Running: xsim.dir/lab_7_1_tb_behav/xsimk.exe -simmode gui -wdb lab_7_1_tb_behav.
 Design successfully loaded
 Design Loading Memory Usage: 10764 KB (Peak: 10764 KB)
 Design Loading CPU Usage: 15 ms
+Simulation completed
+Simulation Memory Usage: 11808 KB (Peak: 11808 KB)
+Simulation CPU Usage: 62 ms

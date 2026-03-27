@@ -33,7 +33,7 @@ signal a_tb, b_tb, c_tb, d_tb, e_tb, f_tb, g_tb : STD_LOGIC;
 
 begin
 	-- instantiate the device under test (uut)
-	dut : lab_6_1 port map (
+	dut : lab_7_1 port map (
 			B3 => BBBB_tb(3),
 			B2 => BBBB_tb(2),
 			B1 => BBBB_tb(1),

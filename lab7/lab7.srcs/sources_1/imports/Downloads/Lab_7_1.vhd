@@ -29,6 +29,14 @@ architecture behavioral of lab_7_1 is
 begin
 
 -- Insert your code here.
+a <= (not(B3) and not(B2) and not(B1) and B0) or (B2 and not(B1) and not(B0));
+b <= (B2 and not(B1) and B0) or (B2 and B1 and not(B0));
+c <= not(B2) and B1 and not(B0);
+d <= (B2 and not(B1) and not(B0)) or (B2 and B1 and B0) or (not(B3) and not(B2) and not(B1) and B0);
+e <= B0 or (B2 and not(B1));
+f <= (not(B3) and not(B2) and B0) or (not(B2) and B1) or (B1 and B0);
+g <= (not(B3) and not(B2) and not(B1)) or (B2 and B1 and B0);
+
 
 disp_right <= '0';		-- turn the seven-segment display on
 disp_left <= '1';		-- turn the seven-segment display off

@@ -1,6 +1,2 @@
 INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Rubey/Documents/GitHub/ece-232-spring-2026/lab6/lab6b_testbenches/lab6b_testbenches.srcs/sim_1/new/adder2bit_tb2.vhd" into library xil_defaultlib
 INFO: [VRFC 10-3107] analyzing entity 'adder2bit_tb2'
-ERROR: [VRFC 10-724] found '0' definitions of operator "+", cannot determine exact overloaded matching definition for "+" [C:/Users/Rubey/Documents/GitHub/ece-232-spring-2026/lab6/lab6b_testbenches/lab6b_testbenches.srcs/sim_1/new/adder2bit_tb2.vhd:63]
-ERROR: [VRFC 10-724] found '0' definitions of operator "+", cannot determine exact overloaded matching definition for "+" [C:/Users/Rubey/Documents/GitHub/ece-232-spring-2026/lab6/lab6b_testbenches/lab6b_testbenches.srcs/sim_1/new/adder2bit_tb2.vhd:65]
-ERROR: [VRFC 10-9458] unit 'behavioral' is ignored due to previous errors [C:/Users/Rubey/Documents/GitHub/ece-232-spring-2026/lab6/lab6b_testbenches/lab6b_testbenches.srcs/sim_1/new/adder2bit_tb2.vhd:38]
-INFO: [VRFC 10-8704] VHDL file 'C:/Users/Rubey/Documents/GitHub/ece-232-spring-2026/lab6/lab6b_testbenches/lab6b_testbenches.srcs/sim_1/new/adder2bit_tb2.vhd' is ignored due to errors

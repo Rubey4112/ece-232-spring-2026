@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "lab_8_Priority_Encoder_tb_behav" "xil_defaultlib.lab_8_Priority_Encoder_tb" -log "elaborate.log" 

@@ -52,7 +52,8 @@ with BBBB select
                 "0110001"	when	"1100",
                 "1000010"	when	"1101",
                 "0110000"	when	"1110",
-                "0111000"	when	"1111";
+                "0111000"	when	"1111",
+                "0000000"   when    others;
                 
  a <= segments(1);
  b <= segments(2);

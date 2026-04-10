@@ -1,0 +1,7 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../lab9.srcs/sources_1/imports/Documents/Lab_9_Modulo10Counter.vhd" \
+"../../../../lab9.srcs/sim_1/imports/Documents/Lab_9_Modulo10Counter_tb.vhd" \
+
+# Do not sort compile order
+nosort

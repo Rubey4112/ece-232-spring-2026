@@ -1,7 +1,0 @@
-# compile vhdl design source files
-vhdl xil_defaultlib  \
-"../../../../lab8.srcs/sources_1/imports/Downloads/Lab_8_Priority_Encoder.vhd" \
-"../../../../lab8.srcs/sim_1/imports/Downloads/Lab_8_Priority_Encoder_tb.vhd" \
-
-# Do not sort compile order
-nosort

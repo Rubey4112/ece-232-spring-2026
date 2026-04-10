@@ -1,0 +1,1 @@
+--incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "lab_9_Modulo10Counter_tb_behav" "xil_defaultlib.lab_9_Modulo10Counter_tb" -log "elaborate.log" 

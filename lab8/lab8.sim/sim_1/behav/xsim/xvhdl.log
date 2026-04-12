@@ -1,4 +1,0 @@
-INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Rubey/Documents/GitHub/ece-232-spring-2026/lab8/lab8.srcs/sources_1/imports/Downloads/Lab_8_Hex_Decoder.vhd" into library xil_defaultlib
-INFO: [VRFC 10-3107] analyzing entity 'lab_8_Hex_Decoder'
-INFO: [VRFC 10-163] Analyzing VHDL file "C:/Users/Rubey/Documents/GitHub/ece-232-spring-2026/lab8/lab8.srcs/sim_1/imports/Downloads/Lab_8_Hex_Decoder_tb.vhd" into library xil_defaultlib
-INFO: [VRFC 10-3107] analyzing entity 'lab_8_Hex_Decoder_tb'

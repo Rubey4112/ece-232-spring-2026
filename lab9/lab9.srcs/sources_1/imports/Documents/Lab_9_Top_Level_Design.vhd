@@ -57,7 +57,7 @@ begin
 mod10counter : lab_9_Modulo10Counter port map (
         cnt_clk => top_clk,
         cnt_en => top_en,
-        cnt_out => sig_out,
+        cnt_out => sig_cout,
         cnt_tc => top_tc
     );	
 

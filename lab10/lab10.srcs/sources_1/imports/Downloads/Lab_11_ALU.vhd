@@ -26,10 +26,16 @@
 
 library IEEE;
 use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.NUMERIC_STD.ALL;
 
 entity lab_11_alu is
  
--- Insert your code here.
+Port (
+	A, B : in SIGNED(3 downto 0);
+	Sel : in STD_LOGIC_VECTOR(2 downto 0);
+	Result : inout SIGNED(3 downto 0);
+	Z, N : out STD_LOGIC
+);
 
 end lab_11_alu;
 
@@ -37,7 +43,16 @@ architecture behavioral of lab_11_alu is
 begin
 
 
--- Insert your code here.
-
-
+with Sel select
+    Result <=   A and B when "000",
+                A or B when "001",
+                A nand B when "010",
+                A nor B when "011",
+                A xor B when "100",
+                A xnor B when "101",
+                A + B when "110",
+                A - B when "111",
+                "0000" when others; 
+    Z <= '1' when Result = "000" else '0';
+    N <= '1' when Result(3) = '1' else '0';
 end behavioral;
